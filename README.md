@@ -17,8 +17,23 @@ Deploying three separate deep neural networks for ASR, Audio Tagging, and Speake
 
 ---
 
-## 2. System & Inference Flow
+## 2. Project Flow (Training & Inference)
 
+### A. 2-Stage Multi-Teacher Knowledge Distillation (Training Flow)
+```text
+Unlabeled Audio
+      │
+      ├──► [ Frozen ASR Teacher: Whisper large-v3 ] ──► L1 Embedding Loss ──┐
+      ├──► [ Frozen AT Teacher: BEATs ]             ──► BCE Logit Loss    ──┼──► [ Conformer-v5 Student (19.31M) ]
+      └──► [ Frozen SV Teacher: ECAPA-TDNN ]        ──► Cosine Sim Loss   ──┘          (Stage 1: Feature Alignment)
+                                                                                         │
+                                                                                         ▼
+                                                                           (Stage 2: Supervised Fine-Tuning)
+                                                                            ├── Stack-3     ──► SV Head (ASP)
+                                                                            └── Final Layer ──► ASR & AT Heads
+```
+
+### B. Live Inference Flow (Deployed Web Studio)
 ```text
 Raw Audio (.wav / .mp3 / .flac / Mic)
         │
