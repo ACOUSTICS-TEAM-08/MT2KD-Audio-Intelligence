@@ -1,0 +1,254 @@
+[
+  {
+    "task": "ASR",
+    "sample_id": "asr_01",
+    "file_name": "asr/asr_01.wav",
+    "ground_truth": "i had made up my mind that if you didn't come for me to night",
+    "extra_info": "Speaker 103"
+  },
+  {
+    "task": "ASR",
+    "sample_id": "asr_02",
+    "file_name": "asr/asr_02.wav",
+    "ground_truth": "chapter ninety nine the law we have seen how quietly",
+    "extra_info": "Speaker 1034"
+  },
+  {
+    "task": "ASR",
+    "sample_id": "asr_03",
+    "file_name": "asr/asr_03.wav",
+    "ground_truth": "was ascending the stairs leading to debray's apartments",
+    "extra_info": "Speaker 1034"
+  },
+  {
+    "task": "ASR",
+    "sample_id": "asr_04",
+    "file_name": "asr/asr_04.wav",
+    "ground_truth": "debray was occupied in repelling the insinuations of a friend who tried to persuade him",
+    "extra_info": "Speaker 1034"
+  },
+  {
+    "task": "ASR",
+    "sample_id": "asr_05",
+    "file_name": "asr/asr_05.wav",
+    "ground_truth": "and the conversation which had become interesting during the discussion of such serious affairs",
+    "extra_info": "Speaker 1034"
+  },
+  {
+    "task": "ASR",
+    "sample_id": "asr_06",
+    "file_name": "asr/asr_06.wav",
+    "ground_truth": "after which they desired me to leave saying that they needed me no longer",
+    "extra_info": "Speaker 1034"
+  },
+  {
+    "task": "ASR",
+    "sample_id": "asr_07",
+    "file_name": "asr/asr_07.wav",
+    "ground_truth": "for in a society such as ours satire inflicts a painful and incurable wound",
+    "extra_info": "Speaker 1034"
+  },
+  {
+    "task": "ASR",
+    "sample_id": "asr_08",
+    "file_name": "asr/asr_08.wav",
+    "ground_truth": "and her glance was turned towards heaven",
+    "extra_info": "Speaker 1034"
+  },
+  {
+    "task": "ASR",
+    "sample_id": "asr_09",
+    "file_name": "asr/asr_09.wav",
+    "ground_truth": "and the neighbors would say to each other in a low voice",
+    "extra_info": "Speaker 1034"
+  },
+  {
+    "task": "ASR",
+    "sample_id": "asr_10",
+    "file_name": "asr/asr_10.wav",
+    "ground_truth": "madame danglars involuntarily shuddered at the desolate aspect of the mansion",
+    "extra_info": "Speaker 1034"
+  },
+  {
+    "task": "ASR",
+    "sample_id": "asr_11",
+    "file_name": "asr/asr_11.wav",
+    "ground_truth": "he saw a lady a fashionable elegantly dressed lady",
+    "extra_info": "Speaker 1034"
+  },
+  {
+    "task": "ASR",
+    "sample_id": "asr_12",
+    "file_name": "asr/asr_12.wav",
+    "ground_truth": "possibly madame and now what do you want",
+    "extra_info": "Speaker 1034"
+  },
+  {
+    "task": "AT",
+    "sample_id": "at_01",
+    "file_name": "at/at_01_Bark.wav",
+    "ground_truth": "Bark",
+    "extra_info": "Environmental Sound"
+  },
+  {
+    "task": "AT",
+    "sample_id": "at_02",
+    "file_name": "at/at_02_Meow.wav",
+    "ground_truth": "Meow",
+    "extra_info": "Environmental Sound"
+  },
+  {
+    "task": "AT",
+    "sample_id": "at_03",
+    "file_name": "at/at_03_Acoustic_guitar.wav",
+    "ground_truth": "Acoustic_guitar",
+    "extra_info": "Environmental Sound"
+  },
+  {
+    "task": "AT",
+    "sample_id": "at_04",
+    "file_name": "at/at_04_Applause.wav",
+    "ground_truth": "Applause",
+    "extra_info": "Environmental Sound"
+  },
+  {
+    "task": "AT",
+    "sample_id": "at_05",
+    "file_name": "at/at_05_Laughter.wav",
+    "ground_truth": "Laughter",
+    "extra_info": "Environmental Sound"
+  },
+  {
+    "task": "AT",
+    "sample_id": "at_06",
+    "file_name": "at/at_06_Telephone.wav",
+    "ground_truth": "Telephone",
+    "extra_info": "Environmental Sound"
+  },
+  {
+    "task": "AT",
+    "sample_id": "at_07",
+    "file_name": "at/at_07_Flute.wav",
+    "ground_truth": "Flute",
+    "extra_info": "Environmental Sound"
+  },
+  {
+    "task": "AT",
+    "sample_id": "at_08",
+    "file_name": "at/at_08_Fireworks.wav",
+    "ground_truth": "Fireworks",
+    "extra_info": "Environmental Sound"
+  },
+  {
+    "task": "AT",
+    "sample_id": "at_09",
+    "file_name": "at/at_09_Glockenspiel.wav",
+    "ground_truth": "Glockenspiel",
+    "extra_info": "Environmental Sound"
+  },
+  {
+    "task": "AT",
+    "sample_id": "at_10",
+    "file_name": "at/at_10_Scissors.wav",
+    "ground_truth": "Scissors",
+    "extra_info": "Environmental Sound"
+  },
+  {
+    "task": "AT",
+    "sample_id": "at_11",
+    "file_name": "at/at_11_Cough.wav",
+    "ground_truth": "Cough",
+    "extra_info": "Environmental Sound"
+  },
+  {
+    "task": "AT",
+    "sample_id": "at_12",
+    "file_name": "at/at_12_Shatter.wav",
+    "ground_truth": "Shatter",
+    "extra_info": "Environmental Sound"
+  },
+  {
+    "task": "SV",
+    "sample_id": "sv_match_01",
+    "file_name": "sv/spk_1_utt1.wav vs sv/spk_1_utt2.wav",
+    "ground_truth": "SAME SPEAKER (MATCH)",
+    "extra_info": "Speaker 103"
+  },
+  {
+    "task": "SV",
+    "sample_id": "sv_match_02",
+    "file_name": "sv/spk_2_utt1.wav vs sv/spk_2_utt2.wav",
+    "ground_truth": "SAME SPEAKER (MATCH)",
+    "extra_info": "Speaker 1034"
+  },
+  {
+    "task": "SV",
+    "sample_id": "sv_match_03",
+    "file_name": "sv/spk_3_utt1.wav vs sv/spk_3_utt2.wav",
+    "ground_truth": "SAME SPEAKER (MATCH)",
+    "extra_info": "Speaker 1040"
+  },
+  {
+    "task": "SV",
+    "sample_id": "sv_match_04",
+    "file_name": "sv/spk_4_utt1.wav vs sv/spk_4_utt2.wav",
+    "ground_truth": "SAME SPEAKER (MATCH)",
+    "extra_info": "Speaker 1069"
+  },
+  {
+    "task": "SV",
+    "sample_id": "sv_match_05",
+    "file_name": "sv/spk_5_utt1.wav vs sv/spk_5_utt2.wav",
+    "ground_truth": "SAME SPEAKER (MATCH)",
+    "extra_info": "Speaker 1081"
+  },
+  {
+    "task": "SV",
+    "sample_id": "sv_match_06",
+    "file_name": "sv/spk_6_utt1.wav vs sv/spk_6_utt2.wav",
+    "ground_truth": "SAME SPEAKER (MATCH)",
+    "extra_info": "Speaker 1088"
+  },
+  {
+    "task": "SV",
+    "sample_id": "sv_diff_01",
+    "file_name": "sv/spk_1_utt1.wav vs sv/spk_2_utt1.wav",
+    "ground_truth": "DIFFERENT SPEAKER (NON-MATCH)",
+    "extra_info": "Speaker 103 vs Speaker 1034"
+  },
+  {
+    "task": "SV",
+    "sample_id": "sv_diff_02",
+    "file_name": "sv/spk_2_utt1.wav vs sv/spk_3_utt1.wav",
+    "ground_truth": "DIFFERENT SPEAKER (NON-MATCH)",
+    "extra_info": "Speaker 1034 vs Speaker 1040"
+  },
+  {
+    "task": "SV",
+    "sample_id": "sv_diff_03",
+    "file_name": "sv/spk_3_utt1.wav vs sv/spk_4_utt1.wav",
+    "ground_truth": "DIFFERENT SPEAKER (NON-MATCH)",
+    "extra_info": "Speaker 1040 vs Speaker 1069"
+  },
+  {
+    "task": "SV",
+    "sample_id": "sv_diff_04",
+    "file_name": "sv/spk_4_utt1.wav vs sv/spk_5_utt1.wav",
+    "ground_truth": "DIFFERENT SPEAKER (NON-MATCH)",
+    "extra_info": "Speaker 1069 vs Speaker 1081"
+  },
+  {
+    "task": "SV",
+    "sample_id": "sv_diff_05",
+    "file_name": "sv/spk_5_utt1.wav vs sv/spk_6_utt1.wav",
+    "ground_truth": "DIFFERENT SPEAKER (NON-MATCH)",
+    "extra_info": "Speaker 1081 vs Speaker 1088"
+  },
+  {
+    "task": "SV",
+    "sample_id": "sv_diff_06",
+    "file_name": "sv/spk_6_utt1.wav vs sv/spk_1_utt1.wav",
+    "ground_truth": "DIFFERENT SPEAKER (NON-MATCH)",
+    "extra_info": "Speaker 1088 vs Speaker 103"
+  }
+]
